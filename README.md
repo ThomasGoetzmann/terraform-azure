@@ -1,5 +1,7 @@
 # Terraform sur Azure — slides (Slidev)
 
+**➡️ [Ouvrir la présentation](https://thomasgoetzmann.github.io/terraform-azure/) ⬅️**
+
 ```bash
 npm install
 npm run dev      # présentation en local
